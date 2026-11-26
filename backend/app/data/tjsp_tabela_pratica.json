@@ -3,10 +3,10 @@
     "source": "AASP",
     "sourceUrl": "https://www.aasp.org.br/produtos-servicos/indices-economicos/indices-judiciais/tabela-pratica-para-calculo-de-atualizacao-monetaria-ipca-e/",
     "sourceLabel": "Tabela Pratica do Tribunal de Justica de Sao Paulo (IPCA-E)",
-    "version": "2026.09",
-    "updatedAt": "2026-10-02",
-    "lastMonth": "Setembro/2026",
-    "totalRecords": 417
+    "version": "2026.11",
+    "updatedAt": "2026-11-16",
+    "lastMonth": "Novembro/2026",
+    "totalRecords": 419
   },
   "factors": [
     {
@@ -2093,6 +2093,16 @@
       "year": 2026,
       "month": 9,
       "factor": 8.566509
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "factor": 8.626474
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "factor": 8.654078
     }
   ]
 }

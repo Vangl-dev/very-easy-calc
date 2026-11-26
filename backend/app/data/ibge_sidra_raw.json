@@ -1,13 +1,13 @@
 {
   "source": "IBGE",
-  "sourceUrl": "https://servicodados.ibge.gov.br/api/v3/agregados/1737/periodos/197912-202609/variaveis/2266?localidades=N1%5Ball%5D",
-  "retrievedAt": "2026-10-09",
+  "sourceUrl": "https://servicodados.ibge.gov.br/api/v3/agregados/1737/periodos/197912-202610/variaveis/2266?localidades=N1%5Ball%5D",
+  "retrievedAt": "2026-11-16",
   "tabela": "1737",
   "variavel": "2266",
   "periodicidade": {
     "frequencia": "mensal",
     "inicio": 197912,
-    "fim": 202609
+    "fim": 202610
   },
   "registros": {
     "197912": "0.0000000076183",
@@ -571,6 +571,7 @@
     "202606": "7652.3700000000000",
     "202607": "7657.7300000000000",
     "202608": "7633.2300000000000",
-    "202609": "7695.8200000000000"
+    "202609": "7695.8200000000000",
+    "202610": "7706.5900000000000"
   }
 }

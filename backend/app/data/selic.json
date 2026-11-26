@@ -3,10 +3,10 @@
     "source": "Banco Central do Brasil",
     "sourceUrl": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.11/dados?formato=json",
     "sourceLabel": "SELIC - Serie SGS 11 do Banco Central do Brasil",
-    "version": "2026.09",
-    "updatedAt": "2026-10-07",
-    "lastMonth": "2026-09",
-    "totalRecords": 45,
+    "version": "2026.10",
+    "updatedAt": "2026-11-16",
+    "lastMonth": "2026-10",
+    "totalRecords": 46,
     "note": "Fator acumulado da taxa SELIC (SGS 11) por competência."
   },
   "factors": [
@@ -324,6 +324,13 @@
       "factor": 1.58341029,
       "mensal": 1.01081673,
       "sourceDate": "01/09/2026"
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "factor": 1.60038417,
+      "mensal": 1.01071982,
+      "sourceDate": "01/10/2026"
     }
   ]
 }

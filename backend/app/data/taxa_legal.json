@@ -3,10 +3,10 @@
     "source": "Banco Central do Brasil",
     "sourceUrl": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.29543/dados?formato=json",
     "sourceLabel": "Taxa Legal - Serie SGS 29543 do Banco Central do Brasil",
-    "version": "2026.09",
-    "updatedAt": "2026-09-30",
-    "lastMonth": "2026-09",
-    "totalRecords": 26
+    "version": "2026.11",
+    "updatedAt": "2026-11-16",
+    "lastMonth": "2026-11",
+    "totalRecords": 28
   },
   "factors": [
     {
@@ -190,6 +190,20 @@
       "factor": 0.01499119,
       "sourceValue": "1.499119",
       "sourceDate": "01/09/2026"
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "factor": 0.0037902,
+      "sourceValue": "0.379020",
+      "sourceDate": "01/10/2026"
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "factor": 0.00749583,
+      "sourceValue": "0.749583",
+      "sourceDate": "01/11/2026"
     }
   ]
 }

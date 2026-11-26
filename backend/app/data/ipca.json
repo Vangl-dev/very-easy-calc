@@ -3,10 +3,10 @@
     "source": "IBGE",
     "sourceUrl": "https://sidra.ibge.gov.br/tabela/1737",
     "sourceLabel": "IPCA - Numero-indice (base: dezembro de 1993 = 100), SIDRA tabela 1737",
-    "version": "2026.09",
-    "updatedAt": "2026-10-09",
-    "lastMonth": "2026-09",
-    "totalRecords": 562,
+    "version": "2026.10",
+    "updatedAt": "2026-11-16",
+    "lastMonth": "2026-10",
+    "totalRecords": 563,
     "note": "Número-índice oficial do IPCA (SIDRA tabela 1737, variável 2266) por competência."
   },
   "factors": [
@@ -2819,6 +2819,11 @@
       "year": 2026,
       "month": 9,
       "factor": 7695.82
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "factor": 7706.59
     }
   ]
 }

@@ -4,7 +4,7 @@
     "sourceUrl": "https://www.ipeadata.gov.br/api/odata4/Metadados('MTE12_SALMIN12')/Valores",
     "sourceLabel": "Salário mínimo vigente — Ipeadata (série MTE12_SALMIN12, Ministério da Economia)",
     "version": "2026.12",
-    "updatedAt": "2026-09-30",
+    "updatedAt": "2026-11-16",
     "lastMonth": "2026-12",
     "totalRecords": 390,
     "note": "Competências anteriores a 07/1994 não foram incluídas: a série da fonte traz valores de períodos anteriores ao Plano Real em unidade não comparável com o nominal em Reais. Antes de estender a cobertura, conferir os valores contra os decretos/leis de fixação de cada ano."
