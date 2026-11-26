@@ -42,6 +42,22 @@ export interface IndexersResponse {
   indexers: IndexerMeta[];
 }
 
+export interface ItemAtualizacaoBase {
+  chave: string;
+  nome: string;
+  situacao: "atualizado" | "sem_alteracao" | "erro";
+  versao_anterior?: string;
+  versao_atual?: string;
+  mensagem?: string;
+}
+
+export interface StatusAtualizacaoBases {
+  estado: "aguardando" | "verificando" | "concluida";
+  iniciado_em: string | null;
+  concluido_em: string | null;
+  itens: ItemAtualizacaoBase[];
+}
+
 export interface CoberturaEfetiva {
   key: string;
   oficial: {

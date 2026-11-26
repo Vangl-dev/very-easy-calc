@@ -11,6 +11,7 @@ from sqlalchemy.orm import Session
 
 from app.api.schemas import CalculoRequest, OverrideIndexadorSchema
 from app.api.service import executar_calculo
+from app.atualizacoes import atualizador_de_bases
 from app.core.config import get_settings
 from app.db import get_session, init_db, seed_indexer_versions, session_scope
 from app.export.pdf import gerar_pdf
@@ -66,6 +67,14 @@ def create_app() -> FastAPI:
     @app.get("/api/health")
     def health():
         return {"status": "ok", "app": settings.app_name, "version": settings.app_version}
+
+    @app.get("/api/atualizacoes/status")
+    def status_atualizacao():
+        return atualizador_de_bases.status()
+
+    @app.post("/api/atualizacoes/verificar", status_code=202)
+    def verificar_atualizacoes():
+        return atualizador_de_bases.iniciar()
 
     @app.get("/api/indexers")
     def indexers(session: Session = Depends(get_session)):

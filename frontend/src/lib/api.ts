@@ -6,6 +6,7 @@ import type {
   ErroApiBody,
   HealthResponse,
   IndexersResponse,
+  StatusAtualizacaoBases,
 } from "../types/api";
 
 const BASE = (import.meta.env.VITE_API_BASE_URL as string | undefined) ?? "";
@@ -94,6 +95,10 @@ export const api = {
   listarCalculos: () => getJson<CalculoResumo[]>("/api/calculos"),
 
   listarIndexadores: () => getJson<IndexersResponse>("/api/indexers"),
+
+  statusAtualizacoes: () => getJson<StatusAtualizacaoBases>("/api/atualizacoes/status"),
+
+  verificarAtualizacoes: () => postJson<StatusAtualizacaoBases>("/api/atualizacoes/verificar", {}),
 
   coberturaIndexador: (key: string) =>
     getJson<CoberturaEfetiva>(`/api/indexers/${encodeURIComponent(key)}/cobertura`),

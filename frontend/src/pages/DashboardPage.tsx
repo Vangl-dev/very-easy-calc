@@ -8,6 +8,7 @@ import { Card } from "../components/ui/Card";
 import { Message } from "../components/ui/Message";
 import { Table, type Columna } from "../components/ui/Table";
 import { Tooltip } from "../components/ui/Tooltip";
+import { AtualizacaoBases } from "../components/layout/AtualizacaoBases";
 
 const capacidades = [
   {
@@ -215,6 +216,7 @@ export function DashboardPage() {
 
   return (
     <div className="space-y-8">
+      <AtualizacaoBases />
       <section className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
         <div>
           <p className="text-xs font-semibold uppercase tracking-wider text-brand-700">
